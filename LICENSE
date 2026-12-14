@@ -1,21 +1,145 @@
-MIT License
+ORIGAMLY PROPRIETARY RELEASE AND CONTROLLED DISTRIBUTION LICENSE
+                                       Version 1.0
 
-Copyright (c) 2026 Origamly Developer Kit
+               Copyright (c) 2026 origamlydev (Origamly Developer Kit — Origamly Ecosystem).
+                                       All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Scope, Proprietary Status, and Non-Open-Source Nature.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+   1.1. Non-Open-Source Release. The Pastry (Partition & System Entry) software
+        artifacts, including bootable images such as
+        pastry-v0.00.1-snapshot-a.iso, accompanying verification files such as
+        pastry-v0.00.1-snapshot-a.iso.sha256, baseline configurations,
+        documentation, and visual assets published by origamlydev, are
+        proprietary works distributed under controlled release terms. They are
+        not open-source or free software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   1.2. Replacement of Permissive Licenses. This license governs the covered
+        release artifacts and supersedes any permissive or open-source license
+        template (including, without limitation, the Apache License, Version 2.0,
+        the MIT License, the GNU General Public License, or BSD licenses).
+        Nothing in this license grants rights to open source code, free forks,
+        public redistribution of modified builds, or automatic derivative
+        licensing.
+
+   1.3. Covered Parties and Artifacts. "Licensor" refers to origamlydev and the
+        Origamly Developer Kit within the Origamly Ecosystem. "You" or "Your"
+        refers to any individual or legal entity accessing, downloading,
+        verifying, booting, executing, displaying, or otherwise interacting with
+        the covered release artifacts.
+
+2. Intellectual Property, Brand Identity, and Anti-Impersonation.
+
+   2.1. Exclusive Ownership. Licensor retains all right, title, and interest in
+        and to Pastry (Partition & System Entry), entry selection and recovery
+        flows, integrity and diagnostic structures, command sets,
+        configuration formats, architecture layouts, documentation, and all
+        associated intellectual property rights.
+
+   2.2. Trademarks and Visual Identity. The names and identifiers "Origamly",
+        "Origamly Developer Kit", "origamlydev", "Pastry", and
+        "Partition & System Entry", together with official visual assets, the
+        Sable (#000000) presentation standard, color system, and typography,
+        are protected brand assets of the Origamly Ecosystem.
+
+   2.3. Restrictions on Misrepresentation and Impersonation. You shall not:
+        (a) claim authorship, ownership, or origin of any Licensor artifact,
+            architecture, or visual asset as Your own or as the work of another
+            party;
+        (b) use confusingly similar names, marks, or visual presentations in a
+            manner likely to mislead others into believing an unofficial or
+            altered build originates from origamlydev; or
+        (c) remove, obscure, alter, or falsify copyright notices, release
+            versioning, product identifiers, or published SHA-256 values.
+
+3. Limited Grant of Use for Controlled Evaluation and Execution.
+
+   3.1. Permitted Execution and Verification. Subject to full compliance with
+        this license, Licensor grants You a limited, non-exclusive,
+        non-transferable, revocable permission to:
+        (a) download authentic release artifacts published by origamlydev;
+        (b) verify file integrity against the official SHA-256 checksum; and
+        (c) boot and run the release image on compatible hardware, virtual
+            machines, or emulators (such as QEMU) for personal, educational, or
+            internal evaluation purposes.
+
+   3.2. Commercial Exploitation Restrictions. You may not sell, rent, lease,
+        sublicense, bundle into commercial products, or offer hosted or
+        commercial services built upon or incorporating the release artifacts
+        without prior written authorization from origamlydev.
+
+4. Restrictions on Reverse Engineering, Modification, and Redistribution.
+
+   4.1. Prohibition on Reverse Engineering. You shall not reverse engineer,
+        decompile, disassemble, patch binaries, extract internal structures, or
+        attempt to derive source code or internal logic from
+        pastry-v0.00.1-snapshot-a.iso or related release binaries, except
+        strictly to the extent applicable law expressly prohibits such
+        restriction.
+
+   4.2. Prohibition on Unauthorized Modification and Repackaging. You shall not
+        modify, alter, inject code or payloads into, repackage, or redistribute
+        altered release artifacts as official or authorized builds of Pastry,
+        Partition & System Entry, or origamlydev.
+
+   4.3. Controlled Redistribution Conditions. Any permitted sharing or mirroring
+        of an unmodified release artifact must preserve the artifact intact,
+        include this license notice, retain accurate SHA-256 verification
+        reference, and never misrepresent origin or official status.
+
+5. Pre-Boot Execution, Resource Scope, and Recovery Behavior.
+
+   5.1. Pre-Boot and Resource Constraints. Pastry is a pre-boot manager and
+        entry picker designed to operate prior to host operating system
+        startup on compatible targets or emulators, subject to strict memory
+        and storage ceilings (including the 32 MB RAM baseline and 16 MB
+        minimum media footprint applicable to the release).
+
+   5.2. Session State and Path Recovery. In-memory entry states, countdown
+        controls, volume scans, and automated path recovery or fallback
+        actions operate within session and target volume boundaries and may
+        reset or vary across reboots, power cycles, or media changes.
+
+   5.3. Integrity Checks and Diagnostic Scope. Header validation, digest
+        verification, and structured fault reporting provide pre-boot
+        visibility and recovery guidance for the release and do not guarantee
+        compatibility across every firmware revision, partition table, or
+        kernel handoff configuration.
+
+   5.4. Integrity Verification Responsibility. You are solely responsible for
+        verifying the SHA-256 digest of downloaded files before execution.
+        Licensor bears no responsibility for corrupted, incomplete, or
+        tampered files obtained outside official verification.
+
+6. Disclaimer of Warranties and Limitation of Liability.
+
+   6.1. Disclaimer of Warranties. To the fullest extent permitted by law, all
+        release artifacts, documentation, and assets are provided "AS IS" and
+        "AS AVAILABLE", without warranties of any kind, whether express,
+        implied, or statutory, including implied warranties of
+        merchantability, fitness for a particular purpose, non-infringement,
+        or compatibility with specific hardware, partitions, or emulators.
+
+   6.2. Limitation of Liability. In no event shall origamlydev, the Origamly
+        Developer Kit, or contributors within the Origamly Ecosystem be liable
+        for any direct, indirect, incidental, special, exemplary, or
+        consequential damages, including loss of data, partition or boot
+        issues, hardware or system damage, operational interruption, or lost
+        profits arising out of or in connection with the use or inability to
+        use the release artifacts.
+
+7. Term, Termination, and Governing Provisions.
+
+   7.1. Automatic Termination on Breach. Any permission granted under Section 3
+        terminates automatically and immediately without notice if You breach
+        any provision of this license, including Sections 1, 2, or 4. Upon
+        termination, You must immediately cease all use and destroy all copies
+        of the release artifacts in Your possession or control.
+
+   7.2. Updates to License Terms. Licensor reserves the right to revise or
+        update this license for future releases or repository updates to
+        maintain clear governance across the Origamly Ecosystem.
+
+   7.3. Severability. If any provision of this license is held invalid or
+        unenforceable, the remaining provisions shall remain in full force and
+        effect to the maximum extent permitted by applicable law.
