@@ -12,7 +12,7 @@ Pre-boot manager and entry picker by **Origamly**.
 
 ## Overview
 
-**Pastry** runs before the main operating system boots to let you select partitions, kernels, UEFI applications, disk images, and **X-Pilar** targets from a single high-contrast **Sable (`#000000`)** interface.
+**Pastry** is a proprietary system image and pre-boot entry picker by **Origamly**. This snapshot ships a boot media image (`pastry-v0.00.1-snapshot-a.iso`) that runs before the main operating system boots so you can choose boot targets from a high-contrast **Sable (`#000000`)** interface with a pure black background, light foreground, and subtle grey accents.
 
 ---
 
@@ -49,9 +49,18 @@ Pre-boot manager and entry picker by **Origamly**.
 
 ---
 
-## Verification & Quick Run
+## Boot, Install & Verification
 
-Verify `pastry-v0.00.1-snapshot-a.iso` against its `.sha256` checksum before use:
+### Boot the Image
+1. Save `pastry-v0.00.1-snapshot-a.iso` to your machine (or attach it to a virtual machine).
+2. Boot the target device from the image via its boot menu (UEFI or CD/DVD option).
+3. Pastry loads with the Sable (`#000000`) theme applied by default.
+
+### Install to a Target Device
+When installing to a target drive, choose an explicit, non-system destination and confirm the action before any data is written. Always back up existing data first.
+
+### Verify the Image
+Check `pastry-v0.00.1-snapshot-a.iso` against its `.sha256` checksum before booting to confirm it was transferred intact:
 
 ```powershell
 # Windows (PowerShell)
@@ -63,6 +72,8 @@ Get-Content .\pastry-v0.00.1-snapshot-a.iso.sha256
 # Linux / macOS
 sha256sum -c pastry-v0.00.1-snapshot-a.iso.sha256
 ```
+
+Compare the resulting SHA-256 value with the checksum printed in `pastry-v0.00.1-snapshot-a.iso.sha256`. A match confirms the image is complete and unmodified.
 
 Run in QEMU:
 
@@ -126,8 +137,8 @@ qemu-system-x86_64 -m 32M -cdrom pastry-v0.00.1-snapshot-a.iso -boot d -no-reboo
 
 ---
 
-## License
+## License & Support
 
-**Copyright © Origamly. All Rights Reserved.**
+**Copyright © 2026 Origamly. All rights reserved.**
 
-Proprietary software owned by **Origamly**. Copying, modification, redistribution, or reverse engineering without prior written permission from Origamly is prohibited. See [`LICENSE`](LICENSE).
+Pastry is proprietary software owned by **Origamly**. Unauthorized copying, modification, redistribution, reverse engineering, and commercial or public reuse without prior written permission from Origamly are prohibited. See the accompanying [`LICENSE`](LICENSE) file.
