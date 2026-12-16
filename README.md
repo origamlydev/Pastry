@@ -12,6 +12,9 @@ Pre-boot manager and entry picker by **Origamly**.
 
 ## Overview
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/origamlydev/Pastry/main/assets/super-x-boot.png" alt="Pastry v0.00.1 Super X Boot Screen" width="900" />
+</p>
 **Pastry** is a proprietary system image and pre-boot entry picker by **Origamly**. This snapshot ships a boot media image (`pastry-v0.00.1-snapshot-a.iso`) that runs before the main operating system boots so you can choose boot targets from a high-contrast **Sable (`#000000`)** interface with a pure black background, light foreground, and subtle grey accents.
 
 ---
